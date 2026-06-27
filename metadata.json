@@ -1,0 +1,6 @@
+{
+  "name": "The Last-Minute Life Saver",
+  "description": "An AI-powered emergency and deadline mitigation platform built for high-stress scenarios. Features proactive task prioritizing, calendar integration, high-contrast accessible layouts, and instant emergency-response triage.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
